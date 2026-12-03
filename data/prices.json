@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:51:02.451Z",
+ "updated": "2026-12-03T00:52:02.690Z",
  "curatedChecked": "2026-10-20",
  "note": "Typical shelf prices (estimates) unless marked as a live offer. Prices vary by store and region.",
  "items": [
@@ -20,7 +20,7 @@
      "price": 4.24,
      "size": "1 kg",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-chicken-breast-fillets-000000000000365448",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -41,7 +41,7 @@
      "price": 2.99,
      "size": "500 g",
      "url": "https://www.aldi.co.uk/product/ashfields-british-turkey-mince-7-fat-000000000000386144",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -51,7 +51,7 @@
    "pack": 500,
    "protein": 21,
    "prices": {
-    "aldi": 3.19,
+    "aldi": 3.09,
     "lidl": 3.49,
     "asda": 3.68
    },
@@ -59,10 +59,10 @@
    "full": {
     "aldi": {
      "name": "Beef Mince 25% Fat",
-     "price": 3.19,
+     "price": 3.09,
      "size": "500 g",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-beef-mince-25-fat-000000000000576030",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -76,24 +76,14 @@
     "lidl": 3.99,
     "asda": 4.25
    },
-   "offers": {
-    "lidl": {
-     "name": "- XXL Pork Mince 12%",
-     "price": 3.99,
-     "was": null,
-     "size": "1 kg",
-     "grams": 1000,
-     "url": "https://www.lidl.co.uk/p/xxl-pork-mince-12/p11392462",
-     "promo": "Pick of the Week"
-    }
-   },
+   "offers": {},
    "full": {
     "aldi": {
      "name": "British Pork Mince 12% Fat",
      "price": 1.99,
      "size": "500 g",
      "url": "https://www.aldi.co.uk/product/ashfields-british-pork-mince-12-fat-000000000000586967",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -107,24 +97,14 @@
     "lidl": 5.29,
     "asda": 5.5
    },
-   "offers": {
-    "lidl": {
-     "name": "Deluxe Salmon Fillets",
-     "price": 9.79,
-     "was": null,
-     "size": "600g",
-     "grams": 600,
-     "url": "https://www.lidl.co.uk/p/deluxe-salmon-fillets/p11397450",
-     "promo": "Pick of the Week"
-    }
-   },
+   "offers": {},
    "full": {
     "aldi": {
      "name": "Boneless Salmon Fillets 4 Pack",
      "price": 6.85,
      "size": "480 g",
      "url": "https://www.aldi.co.uk/product/the-fishmonger-boneless-salmon-fillets-4-pack-000000000000525810",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -145,7 +125,7 @@
      "price": 1.89,
      "size": "380 g",
      "url": "https://www.aldi.co.uk/product/the-fishmonger-skinless-boneless-basa-fillets-000000000000273392",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -159,14 +139,24 @@
     "lidl": 3.49,
     "asda": 3.75
    },
-   "offers": {},
+   "offers": {
+    "lidl": {
+     "name": "Deluxe XXL Raw Jumbo King Prawns",
+     "price": 4.99,
+     "was": null,
+     "size": "320g",
+     "grams": 320,
+     "url": "https://www.lidl.co.uk/p/deluxe-xxl-raw-jumbo-king-prawns/p11397403",
+     "promo": "Pick of the Week"
+    }
+   },
    "full": {
     "aldi": {
      "name": "Prawn & White Wine Salmon Wellington",
      "price": 4.99,
      "size": "700 g",
      "url": "https://www.aldi.co.uk/product/specially-selected-prawn-white-wine-salmon-wellington-000000000365932002",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -197,7 +187,7 @@
      "price": 0.59,
      "size": "145 g",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-tuna-chunks-in-brine-000000000000227713",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -218,7 +208,7 @@
      "price": 0.55,
      "size": "250 g",
      "url": "https://www.aldi.co.uk/product/worldwide-foods-ready-to-heat-egg-fried-rice-000000000000653709",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -239,7 +229,7 @@
      "price": 0.69,
      "size": "150 g",
      "url": "https://www.aldi.co.uk/product/brooklea-passionfruit-skyr-yogurt-pouch-000000000423184001",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -260,7 +250,7 @@
      "price": 0.55,
      "size": "500 g",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-fat-free-natural-yogurt-000000000000416735",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -293,7 +283,7 @@
      "price": 1.75,
      "size": "400 g",
      "url": "https://www.aldi.co.uk/product/plant-menu-organic-natural-tofu-000000000707290002",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -314,7 +304,7 @@
      "price": 0.89,
      "size": "500 g",
      "url": "https://www.aldi.co.uk/product/worldwide-foods-red-lentils-000000000000336258",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -335,7 +325,7 @@
      "price": 1.99,
      "size": "227 g",
      "url": "https://www.aldi.co.uk/product/specially-selected-harissa-red-pepper-and-chickpea-burgers-000000000639389002",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -356,7 +346,7 @@
      "price": 0.85,
      "size": "1 kg",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-porridge-oats-000000000000337387",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -377,7 +367,7 @@
      "price": 0.52,
      "size": "1 kg",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-long-grain-white-rice-000000000000337400",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -408,7 +398,7 @@
      "price": 1.99,
      "size": "2.5 kg",
      "url": "https://www.aldi.co.uk/product/nature-s-pick-british-baking-potatoes-000000000000339757",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -418,11 +408,20 @@
    "pack": 496,
    "protein": 9,
    "prices": {
-    "aldi": 1.09,
+    "aldi": 5.89,
     "lidl": 1.09,
     "asda": 1.25
    },
-   "offers": {}
+   "offers": {},
+   "full": {
+    "aldi": {
+     "name": "Chicken Chipolatas Wrapped in Bacon",
+     "price": 2.99,
+     "size": "252 g",
+     "url": "https://www.aldi.co.uk/product/ashfields-chicken-chipolatas-wrapped-in-bacon-000000000000751495",
+     "checked": "2026-12-03T00:52:46.087Z"
+    }
+   }
   },
   {
    "key": "frozenveg",
@@ -438,11 +437,11 @@
     "lidl": {
      "name": "Tenderstem Broccoli 200g",
      "price": 1.19,
-     "was": 1.49,
-     "size": "200g",
+     "was": null,
+     "size": "",
      "grams": 200,
-     "url": "https://www.lidl.co.uk/p/tenderstem-broccoli-200g/p11029744",
-     "promo": "Pick of the Week"
+     "url": "https://www.lidl.co.uk/p/tenderstem-broccoli-200g/p66000554",
+     "promo": "Leaflet"
     }
    },
    "full": {
@@ -451,7 +450,7 @@
      "price": 1.19,
      "size": "1 kg",
      "url": "https://www.aldi.co.uk/product/four-seasons-broccoli-florets-000000000275878002",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -472,7 +471,7 @@
      "price": 1.09,
      "size": "240 g",
      "url": "https://www.aldi.co.uk/product/nature-s-pick-baby-spinach-000000000000339750",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -486,14 +485,24 @@
     "lidl": 1.19,
     "asda": 1.35
    },
-   "offers": {},
+   "offers": {
+    "lidl": {
+     "name": "Sweet Pointed Red Pepper",
+     "price": 1.69,
+     "was": null,
+     "size": "500g",
+     "grams": 500,
+     "url": "https://www.lidl.co.uk/p/sweet-pointed-red-pepper/p11151122",
+     "promo": "Lidl Plus price · SAVE 29%"
+    }
+   },
    "full": {
     "aldi": {
      "name": "Wonky Mixed Peppers",
      "price": 1.69,
      "size": "600 g",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-wonky-mixed-peppers-000000000000275381",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -514,7 +523,7 @@
      "price": 0.85,
      "size": "1 kg",
      "url": "https://www.aldi.co.uk/product/four-seasons-frozen-carrots-000000000761169002",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -535,7 +544,7 @@
      "price": 0.43,
      "size": "400 g",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-chopped-tomatoes-in-tomato-juice-000000000000278702",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -549,14 +558,24 @@
     "lidl": 1.99,
     "asda": 2.25
    },
-   "offers": {},
+   "offers": {
+    "lidl": {
+     "name": "Raspberries 150g",
+     "price": 1.59,
+     "was": null,
+     "size": "",
+     "grams": 150,
+     "url": "https://www.lidl.co.uk/p/raspberries-150g/p11150948",
+     "promo": "Leaflet"
+    }
+   },
    "full": {
     "aldi": {
      "name": "Strawberry, Apricot and Raspberry Fromage Frais",
      "price": 0.84,
      "size": "600 g",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-strawberry-apricot-and-raspberry-fromage-frais-000000000000515297",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -577,7 +596,7 @@
      "price": 0.55,
      "size": "330 ml",
      "url": "https://www.aldi.co.uk/product/cowbelle-banana-extra-thick-milkshake-000000000418246002",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -598,7 +617,7 @@
      "price": 0.65,
      "size": "1 l",
      "url": "https://www.aldi.co.uk/product/everyday-essentials-semi-skimmed-uht-milk-000000000000534181",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   },
@@ -619,7 +638,7 @@
      "price": 2.15,
      "size": "500 g",
      "url": "https://www.aldi.co.uk/product/nordpak-lighter-spreadable-butter-000000000000423842",
-     "checked": "2026-11-29T03:51:44.839Z"
+     "checked": "2026-12-03T00:52:46.087Z"
     }
    }
   }
