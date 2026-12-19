@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T02:31:24.999Z",
+ "updated": "2026-12-19T02:24:36.726Z",
  "highProteinMin": 10,
  "stores": {
   "aldi": {
    "status": "live",
-   "checked": "2026-12-18T02:31:24.999Z",
+   "checked": "2026-12-19T02:24:36.726Z",
    "note": "",
    "items": [
     {
@@ -14,10 +14,10 @@
      "name": "Ginger",
      "brand": "NATURE'S PICK",
      "size": "125 g",
-     "price": 0.59,
-     "was": 0.99,
-     "perKg": 4.72,
-     "promo": "Save 40%",
+     "price": 0.99,
+     "was": null,
+     "perKg": 7.92,
+     "promo": "Super Six",
      "url": "https://www.aldi.co.uk/product/nature-s-pick-ginger-000000000000266261",
      "from": null,
      "to": null,
@@ -86,7 +86,7 @@
      "name": "Large Brown Onions",
      "brand": "NATURE'S PICK",
      "size": "3 Each",
-     "price": 0.59,
+     "price": 0.95,
      "was": null,
      "perKg": null,
      "promo": "Super Six",
@@ -363,7 +363,7 @@
   },
   "lidl": {
    "status": "live",
-   "checked": "2026-12-18T02:31:24.999Z",
+   "checked": "2026-12-19T02:24:36.726Z",
    "note": "",
    "items": [
     {
@@ -415,7 +415,7 @@
      "promo": "Lidl Plus price · Save 31%",
      "url": "https://www.lidl.co.uk/p/large-oranges/p11030076",
      "from": "2026-12-27",
-     "to": "2026-12-30",
+     "to": "2027-01-06",
      "protein": 1,
      "kcal100": 55,
      "tag": "fruit"
@@ -433,7 +433,7 @@
      "promo": "Lidl Plus price · Save 28%",
      "url": "https://www.lidl.co.uk/p/british-apples/p11491819",
      "from": "2026-12-27",
-     "to": "2026-12-30",
+     "to": "2027-01-06",
      "protein": 1,
      "kcal100": 55,
      "tag": "fruit"
@@ -451,7 +451,7 @@
      "promo": "Pick of the Week",
      "url": "https://www.lidl.co.uk/p/ripe-ready-large-kiwi/p11030005",
      "from": "2026-12-27",
-     "to": "2026-12-30",
+     "to": "2027-01-06",
      "protein": 1,
      "kcal100": 55,
      "tag": "fruit"
@@ -505,7 +505,7 @@
      "promo": "Pick of the Week",
      "url": "https://www.lidl.co.uk/p/lemon-750g/p11030073",
      "from": "2026-12-27",
-     "to": "2026-12-30",
+     "to": "2027-01-06",
      "protein": null,
      "kcal100": null,
      "tag": null
@@ -1600,7 +1600,7 @@
      "price": 0.95,
      "was": null,
      "perKg": 7.67,
-     "promo": "Lidl Plus price",
+     "promo": "Lidl Plus price · Save 20p",
      "url": "https://www.lidl.co.uk/p/deluxe-sweet-chilli-roast-chicken/p11028470",
      "from": "2026-12-24",
      "to": "2026-12-30",
@@ -4464,7 +4464,7 @@
   },
   "asda": {
    "status": "fallback",
-   "checked": "2026-12-18T02:31:24.999Z",
+   "checked": "2026-12-19T02:24:36.726Z",
    "note": "Asda blocks automated requests (HTTP 403); we don't bypass that.",
    "items": [],
    "pages": [
