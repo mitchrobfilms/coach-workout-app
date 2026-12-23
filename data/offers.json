@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T03:59:55.154Z",
+ "updated": "2026-12-23T03:27:26.323Z",
  "highProteinMin": 10,
  "stores": {
   "aldi": {
    "status": "live",
-   "checked": "2026-12-22T03:59:55.154Z",
+   "checked": "2026-12-23T03:27:26.323Z",
    "note": "",
    "items": [
     {
@@ -237,7 +237,7 @@
   },
   "lidl": {
    "status": "live",
-   "checked": "2026-12-22T03:59:55.154Z",
+   "checked": "2026-12-23T03:27:26.323Z",
    "note": "",
    "items": [
     {
@@ -1072,14 +1072,14 @@
      "store": "lidl",
      "source": "Lidl Plus offers",
      "id": "11253494",
-     "name": "VIAJERO Merlot Reserva",
+     "name": "DELUXE Merlot Reserva",
      "brand": "",
      "size": "<p>Available in England only</p>",
      "price": 6.99,
      "was": null,
      "perKg": null,
      "promo": "Lidl Plus price · Buy 3 get 30% off",
-     "url": "https://www.lidl.co.uk/p/viajero-merlot-reserva/p11253494",
+     "url": "https://www.lidl.co.uk/p/deluxe-merlot-reserva/p11253494",
      "from": "2026-12-03",
      "to": "2026-12-31",
      "protein": null,
@@ -1090,14 +1090,14 @@
      "store": "lidl",
      "source": "Lidl Plus offers",
      "id": "66000566",
-     "name": "VIAJERO Merlot Reserva",
+     "name": "DELUXE Merlot Reserva",
      "brand": "",
      "size": "<p>Available in Wales only</p>",
      "price": 6.29,
      "was": null,
      "perKg": 9.32,
      "promo": "Lidl Plus price · Save 10%",
-     "url": "https://www.lidl.co.uk/p/viajero-merlot-reserva/p66000566",
+     "url": "https://www.lidl.co.uk/p/deluxe-merlot-reserva/p66000566",
      "from": "2026-12-03",
      "to": "2026-12-31",
      "protein": null,
@@ -4338,7 +4338,7 @@
   },
   "asda": {
    "status": "fallback",
-   "checked": "2026-12-22T03:59:55.154Z",
+   "checked": "2026-12-23T03:27:26.323Z",
    "note": "Asda blocks automated requests (HTTP 403); we don't bypass that.",
    "items": [],
    "pages": [
