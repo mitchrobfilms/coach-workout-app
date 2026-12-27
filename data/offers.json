@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T03:11:53.393Z",
+ "updated": "2026-12-27T02:41:37.487Z",
  "highProteinMin": 10,
  "stores": {
   "aldi": {
    "status": "live",
-   "checked": "2026-12-26T03:11:53.393Z",
+   "checked": "2026-12-27T02:41:37.487Z",
    "note": "",
    "items": [
     {
@@ -237,7 +237,7 @@
   },
   "lidl": {
    "status": "live",
-   "checked": "2026-12-26T03:11:53.393Z",
+   "checked": "2026-12-27T02:41:37.487Z",
    "note": "",
    "items": [
     {
@@ -419,6 +419,24 @@
      "protein": null,
      "kcal100": null,
      "tag": null
+    },
+    {
+     "store": "lidl",
+     "source": "Pick of the Week",
+     "id": "66000831",
+     "name": "Parsnips",
+     "brand": "",
+     "size": "<p>Available in Scotland</p>",
+     "price": 0.39,
+     "was": null,
+     "perKg": 1.48,
+     "promo": "Lidl Plus price · Save 47%",
+     "url": "https://www.lidl.co.uk/p/parsnips/p66000831",
+     "from": "2026-12-27",
+     "to": "2026-12-31",
+     "protein": 1,
+     "kcal100": 30,
+     "tag": "veg"
     },
     {
      "store": "lidl",
@@ -982,14 +1000,14 @@
      "store": "lidl",
      "source": "Lidl Plus offers",
      "id": "11008200",
-     "name": "DELUXE Chile Chardonnay Reserva Privada",
+     "name": "CIMAROSA Chile Chardonnay Reserva Privada",
      "brand": "",
      "size": "<p>Available in England only</p>",
      "price": 6.49,
      "was": null,
      "perKg": null,
      "promo": "Lidl Plus price · Buy 3 get 30% off",
-     "url": "https://www.lidl.co.uk/p/deluxe-chile-chardonnay-reserva-privada/p11008200",
+     "url": "https://www.lidl.co.uk/p/cimarosa-chile-chardonnay-reserva-privada/p11008200",
      "from": "2026-12-03",
      "to": "2026-12-31",
      "protein": null,
@@ -3052,8 +3070,8 @@
      "store": "lidl",
      "source": "Leaflet 24/12-30/12",
      "id": "11062552",
-     "name": "Grillmeister BBQ Pizza Oven",
-     "brand": "Grillmeister",
+     "name": "GRILLMEISTER BBQ Pizza Oven",
+     "brand": "GRILLMEISTER",
      "size": "",
      "price": 14.99,
      "was": null,
@@ -3646,7 +3664,7 @@
    "pages": [
     {
      "path": "/c/pick-of-the-week/a10092198",
-     "result": "13 items"
+     "result": "14 items"
     },
     {
      "path": "/c/pick-of-the-week/a10090370",
@@ -3672,7 +3690,7 @@
   },
   "asda": {
    "status": "fallback",
-   "checked": "2026-12-26T03:11:53.393Z",
+   "checked": "2026-12-27T02:41:37.487Z",
    "note": "Asda blocks automated requests (HTTP 403); we don't bypass that.",
    "items": [],
    "pages": [
